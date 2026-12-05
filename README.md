@@ -40,7 +40,7 @@ Put the bot's highest role above every role it needs to assign. Configure only r
 | /erlc info | Live ER:LC server information (requires API key) |
 | /session start, shutdown, full, low | Session status and announcements |
 | /feedback | Submit staff feedback |
-| /shift start, end, status, hours | Staff time tracking |
+| /shift start, end, status, hours | Staff time tracking |\n| /loa request, end, list | Leave requests with manager approval buttons |
 | /note add, list | Private staff notes |
 | /help | Command reference |
 
