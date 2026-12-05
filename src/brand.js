@@ -1,0 +1,3 @@
+require('dotenv').config();
+const guildId=process.env.GUILD_ID||'1565621941606424606';
+module.exports={name:process.env.BOT_NAME||'Oakridge Roleplay',guildId,logo:'https://cdn.discordapp.com/icons/1565621941606424606/387d82864ac9eee4ea42b80b539711e3.webp?size=512',footer:'OAKRIDGE ROLEPLAY  •  STAFF MANAGEMENT',colors:{primary:0x315f49,gold:0xc7a45b,success:0x398567,danger:0xc75b5b,warn:0xc99a45,neutral:0x343a40}};
